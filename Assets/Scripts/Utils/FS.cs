@@ -75,5 +75,24 @@ namespace com.lvinagre.utils
 			result (filename);
 			yield return null;
 		}
+
+		/// <summary>
+		/// Saves data to file. 
+		/// </summary>
+		/// <returns>Execute result action with the file name on success or error action with a error message on failure.</returns>
+		/// <param name="filename">the filename to save to.</param>
+		/// <param name="result">Action to be taken on successfully saving.</param>
+		/// <param name="error">Action to be taken on failed saving.</param>
+		public static IEnumerator SaveByteData2File (byte[] data, String filename, Action<String> result, Action<String> error)
+		{
+			try {
+				File.WriteAllBytes (filename, data);
+			} catch (Exception e) {
+				error (e.Message);
+				yield break;
+			}
+			result (filename);
+			yield return null;
+		}
 	}
 }

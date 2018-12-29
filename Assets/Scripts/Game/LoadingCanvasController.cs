@@ -37,7 +37,8 @@ namespace com.lvinagre.biblemen
 		{
 			if (show) { 
 				bibleText.text = text;
-				loadingCanvasTree.GetComponent<DOTweenAnimation> ().DORestart ();
+				if (loadingCanvasTree.transform.localScale.x == 0)
+					loadingCanvasTree.GetComponent<DOTweenAnimation> ().DORestart ();
 			} else {
 				loadingCanvasTree.transform.DOScale (Vector3.zero, loadingCanvasTree.GetComponent<DOTweenAnimation> ().duration);
 			}

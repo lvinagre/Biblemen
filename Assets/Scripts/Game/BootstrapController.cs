@@ -52,20 +52,18 @@ namespace com.lvinagre.biblemen
 					},
 					fsLoadError => {
 						StartCoroutine (
-							Ntw.GetJson2Obj<Bible> (
+							Ntw.GetByteData (
 								"https://gitlab.com/lvinagre/BibleMen/raw/master/Assets/Books/" + i18n.GetString ("key_bookFileName"),
 								ntwResult => {
-									gameController.bible = ntwResult;
-									loadingCanvas.GetComponent<LoadingCanvasController> ().ShowLoadingCanvas (true, gameController.ShowRandomBibleVerse ());
 									StartCoroutine (
-										FS.SaveObj2JsonFile<Bible> (
+										FS.SaveByteData2File (
 											ntwResult,
 											Application.persistentDataPath + "/" + i18n.GetString ("key_bookFileName"),
 											fsSaveResult => {
-												StartCoroutine (LevelLoader.LoadLevel ("Start", gameController.loadingDelay));
+												BootstrapGame (language);
 											},
 											error => {
-												StartCoroutine (LevelLoader.LoadLevel ("Start", gameController.loadingDelay));
+												BootstrapGame (language);
 											}
 										)
 									);
