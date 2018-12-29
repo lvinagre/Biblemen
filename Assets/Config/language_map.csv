@@ -1,0 +1,21 @@
+KEY;English;Spanish;Portuguese
+str_Code;en;es;pt
+key_backToStart;Back to Start;Volver al Inicio;Voltar ao Início
+key_bookFileName;en_kjv.json;es_rvr.json;pt_nvi.json
+key_endSuccess;Great! You remembered it! The verse is ;¡Dale! ¡Tu recordaste! El verso és ;Isso! Você lembrou! O versículo é 
+key_enjoy;Enjoy!;¡Diviértete!;Divirta-se!
+key_error_manaLoading;There was an error loading the mana amount. The game will go back to Start Screen.;Ocurrió un error al cargar la quantidad disponible de maná. El juego volverá a la pantalla de inicio.;Ocorreu um erro ao carregar a quantidade de maná disponível. O jogo voltará à tela de início.
+key_error_bibleLoading;There is no saved Bible and cannot download it either.;No hay Biblia salva y no se ha podido descargar una.;Não há Bíblia salva e também não foi possível fazer download de uma.
+key_help;Help;Ayuda;Ajuda
+key_help_GameDescription;BibleMen is a hangman style game. You'll be challenged to remember/find words and complete different Bible verses. Each wrong guess will consume your manah, but you'll also be rewarded for guessing correctly.;BibleMen es un juego al estilo del ahorcado. Serás desafiado a recordar/encontrar palabras y completar diferentes versículos de la Biblia. Cada suposición incorrecta consumirá tu maná, pero también serás recompensado por adivinar correctamente.;BibleMen é um jogo no estilo forca. Você será desafiado a lembrar/encontrar palavras e completar diferentes versículos da Bíblia. Cada palpite errado irá consumir seu maná, mas você também será recompensado por adivinhar corretamente.
+key_help_KeyboardHelp;The keyboard will remain hidden so you can see the entire game screen. It can be toggled clicking on the fence to the left of the screen.;El teclado permanecerá oculto para que puedas ver toda la pantalla del juego. Se puede alternar haciendo clic en la cerca a la izquierda de la pantalla.;O teclado permanecerá oculto para que você possa ver a tela do jogo inteira. Para alterna-lo clique na cerca à esquerda da tela.
+key_keepPlaying;Keep Playing;Continuar Jugando;Continuar Jogando
+key_loading;Loading...;Cargando...;Carregando...
+key_manaFileName;mana.json;mana.json;mana.json
+key_manaSaveFromAds;Thanks! Now saving you manah...;Salvando tu maná...;Salvando seu maná...
+key_play;Play;Jugar;Jogar
+key_preach_freePlay;You can always play BibleMen for free as you get manah every day. However, you can play and help us taking the Word of God everywhere and you would get the same manah amount.;Siempre puedes jugar a BibleMen de forma gratuita, ya que obtienes maná todos los días. Sin embargo, puedes jugar y ayudarnos a llevar la Palabra de Dios a todas partes y obtendrás la misma cantidad de maná.;Você sempre pode jogar BibleMen gratuitamente enquanto recebe maná todos os dias. No entanto, você pode jogar e nos ajudar a levar a Palavra de Deus a todos os lugares e você obterá o mesmo valor de maná.
+key_preach_freePlayHow;To get the manah, you may watch for an advertisement. All the money gathered will be reverted to help missions and missionaries.;Para obtener el maná, puedes ver un anuncio. Todo el dinero reunido se revertirá para ayudar en misiones y misioneros.;Para obter o maná, você pode assistir a um anúncio. Todo o dinheiro arrecadado será revertido para ajudar em missões e missionários.
+key_preach_title;Help us preaching the Word of God!;¡Ayúdanos a predicar la palabra de Dios!;Ajude-nos a pregar a palavra de Deus!
+key_selectLanguage;Select a language;Elige un idioma;Escolha um idioma
+key_view;View;Ver;Ver
