@@ -15,12 +15,6 @@ namespace com.lvinagre.biblemen
 		GameObject keyboardCanvasTree;
 
 		/// <summary>
-		/// The default keyboard canvas position.
-		/// </summary>
-		[SerializeField]
-		Vector3 defaultPosition;
-
-		/// <summary>
 		/// Keyboard shown switch.
 		/// </summary>
 		bool isShown = false;
@@ -38,7 +32,6 @@ namespace com.lvinagre.biblemen
 			keyboardCanvasTree = transform.Find ("KeyboardCanvasTree").gameObject;
 			keyboardCanvasTree.transform.Find ("Fence").GetComponent<Button> ().onClick.AddListener (ToggleKeyboard);
 			letterButtons = keyboardCanvasTree.transform.Find ("Viewport").transform.Find ("Letters");
-			defaultPosition = keyboardCanvasTree.transform.position;
 		}
 
 		/// <summary>
@@ -50,7 +43,7 @@ namespace com.lvinagre.biblemen
 			if (show) { 
 				keyboardCanvasTree.GetComponent<DOTweenAnimation> ().DORestart ();
 			} else {
-				keyboardCanvasTree.transform.DOMove (defaultPosition, keyboardCanvasTree.GetComponent<DOTweenAnimation> ().duration);
+				keyboardCanvasTree.GetComponent<DOTweenAnimation> ().DOPlayBackwards ();
 			}
 			isShown = show;
 		}
@@ -61,7 +54,7 @@ namespace com.lvinagre.biblemen
 		void ToggleKeyboard ()
 		{
 			if (isShown) { 
-				keyboardCanvasTree.transform.DOMove (defaultPosition, keyboardCanvasTree.GetComponent<DOTweenAnimation> ().duration);
+				keyboardCanvasTree.GetComponent<DOTweenAnimation> ().DOPlayBackwards ();
 			} else {
 				keyboardCanvasTree.GetComponent<DOTweenAnimation> ().DORestart ();
 			}
