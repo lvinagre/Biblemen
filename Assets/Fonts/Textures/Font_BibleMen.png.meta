@@ -1,38 +1,96 @@
 fileFormatVersion: 2
 guid: c8800486540c74d42ae253615e941232
 TextureImporter:
-  fileIDToRecycleName:
-    21300000: Font_BibleMen_0
-    21300002: Font_BibleMen_1
-    21300004: Font_BibleMen_2
-    21300006: Font_BibleMen_3
-    21300008: Font_BibleMen_4
-    21300010: Font_BibleMen_5
-    21300012: Font_BibleMen_6
-    21300014: Font_BibleMen_7
-    21300016: Font_BibleMen_8
-    21300018: Font_BibleMen_9
-    21300020: Font_BibleMen_10
-    21300022: Font_BibleMen_11
-    21300024: Font_BibleMen_12
-    21300026: Font_BibleMen_13
-    21300028: Font_BibleMen_14
-    21300030: Font_BibleMen_15
-    21300032: Font_BibleMen_16
-    21300034: Font_BibleMen_17
-    21300036: Font_BibleMen_18
-    21300038: Font_BibleMen_19
-    21300040: Font_BibleMen_20
-    21300042: Font_BibleMen_21
-    21300044: Font_BibleMen_22
-    21300046: Font_BibleMen_23
-    21300048: Font_BibleMen_24
-    21300050: Font_BibleMen_25
-    21300052: Font_BibleMen_26
-    21300054: Font_BibleMen_27
-    2186277476908879412: ImportLogs
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Font_BibleMen_0
+  - first:
+      213: 21300002
+    second: Font_BibleMen_1
+  - first:
+      213: 21300004
+    second: Font_BibleMen_2
+  - first:
+      213: 21300006
+    second: Font_BibleMen_3
+  - first:
+      213: 21300008
+    second: Font_BibleMen_4
+  - first:
+      213: 21300010
+    second: Font_BibleMen_5
+  - first:
+      213: 21300012
+    second: Font_BibleMen_6
+  - first:
+      213: 21300014
+    second: Font_BibleMen_7
+  - first:
+      213: 21300016
+    second: Font_BibleMen_8
+  - first:
+      213: 21300018
+    second: Font_BibleMen_9
+  - first:
+      213: 21300020
+    second: Font_BibleMen_10
+  - first:
+      213: 21300022
+    second: Font_BibleMen_11
+  - first:
+      213: 21300024
+    second: Font_BibleMen_12
+  - first:
+      213: 21300026
+    second: Font_BibleMen_13
+  - first:
+      213: 21300028
+    second: Font_BibleMen_14
+  - first:
+      213: 21300030
+    second: Font_BibleMen_15
+  - first:
+      213: 21300032
+    second: Font_BibleMen_16
+  - first:
+      213: 21300034
+    second: Font_BibleMen_17
+  - first:
+      213: 21300036
+    second: Font_BibleMen_18
+  - first:
+      213: 21300038
+    second: Font_BibleMen_19
+  - first:
+      213: 21300040
+    second: Font_BibleMen_20
+  - first:
+      213: 21300042
+    second: Font_BibleMen_21
+  - first:
+      213: 21300044
+    second: Font_BibleMen_22
+  - first:
+      213: 21300046
+    second: Font_BibleMen_23
+  - first:
+      213: 21300048
+    second: Font_BibleMen_24
+  - first:
+      213: 21300050
+    second: Font_BibleMen_25
+  - first:
+      213: 21300052
+    second: Font_BibleMen_26
+  - first:
+      213: 21300054
+    second: Font_BibleMen_27
+  - first:
+      41386430: 2186277476908879412
+    second: ImportLogs
   externalObjects: {}
-  serializedVersion: 7
+  serializedVersion: 11
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -86,8 +144,9 @@ TextureImporter:
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  applyGammaDecoding: 1
   platformSettings:
-  - serializedVersion: 2
+  - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 1024
     resizeAlgorithm: 0
@@ -98,7 +157,8 @@ TextureImporter:
     allowsAlphaSplitting: 0
     overridden: 0
     androidETC2FallbackOverride: 0
-  - serializedVersion: 2
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
     buildTarget: Standalone
     maxTextureSize: 1024
     resizeAlgorithm: 0
@@ -109,7 +169,8 @@ TextureImporter:
     allowsAlphaSplitting: 0
     overridden: 0
     androidETC2FallbackOverride: 0
-  - serializedVersion: 2
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
     buildTarget: iPhone
     maxTextureSize: 1024
     resizeAlgorithm: 0
@@ -120,7 +181,8 @@ TextureImporter:
     allowsAlphaSplitting: 0
     overridden: 0
     androidETC2FallbackOverride: 0
-  - serializedVersion: 2
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
     buildTarget: Android
     maxTextureSize: 1024
     resizeAlgorithm: 0
@@ -131,7 +193,8 @@ TextureImporter:
     allowsAlphaSplitting: 0
     overridden: 0
     androidETC2FallbackOverride: 0
-  - serializedVersion: 2
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
     buildTarget: WebGL
     maxTextureSize: 1024
     resizeAlgorithm: 0
@@ -142,6 +205,7 @@ TextureImporter:
     allowsAlphaSplitting: 0
     overridden: 0
     androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -161,6 +225,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 17f3bf5d147455f4a91c49ac5b059783
+      internalID: 21300000
       vertices: []
       indices: 
       edges: []
@@ -181,6 +246,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 8725e321cc03c844da1ce73b9896de31
+      internalID: 21300002
       vertices: []
       indices: 
       edges: []
@@ -201,6 +267,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 523e7261fd7c90249888995cbabb5141
+      internalID: 21300004
       vertices: []
       indices: 
       edges: []
@@ -221,6 +288,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 9b203be545c76c348b7766362c5c21c2
+      internalID: 21300006
       vertices: []
       indices: 
       edges: []
@@ -241,6 +309,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 039bfb1d33d89fc459dfaf66a064892a
+      internalID: 21300008
       vertices: []
       indices: 
       edges: []
@@ -261,6 +330,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: d22bc92ccf8b5bf48bdad140625376f6
+      internalID: 21300010
       vertices: []
       indices: 
       edges: []
@@ -281,6 +351,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 0edb5aeb0571cfb449206dee92fed83e
+      internalID: 21300012
       vertices: []
       indices: 
       edges: []
@@ -301,6 +372,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: f750c8dc1b267614d84a23e60086ee4c
+      internalID: 21300014
       vertices: []
       indices: 
       edges: []
@@ -321,6 +393,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 1d22e93b1e9d44546a67ccbb32dc1ad1
+      internalID: 21300016
       vertices: []
       indices: 
       edges: []
@@ -341,6 +414,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: fc30d957eba9abe408d235b176c29d5d
+      internalID: 21300018
       vertices: []
       indices: 
       edges: []
@@ -361,6 +435,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: f1d383e0719cb2e43a54e471d03993cf
+      internalID: 21300020
       vertices: []
       indices: 
       edges: []
@@ -381,6 +456,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 398a4fb0fed35a74ca82e32fcf4330fb
+      internalID: 21300022
       vertices: []
       indices: 
       edges: []
@@ -401,6 +477,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: aac11cc2b71daf647836420ad8061cf9
+      internalID: 21300024
       vertices: []
       indices: 
       edges: []
@@ -421,6 +498,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 1200ca02a133dc9448cded31810e747d
+      internalID: 21300026
       vertices: []
       indices: 
       edges: []
@@ -441,6 +519,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: ff994c0bd43ed5142a00c6a5e69d606f
+      internalID: 21300028
       vertices: []
       indices: 
       edges: []
@@ -461,6 +540,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 7d7836b5fb3e44441acda88627a059dc
+      internalID: 21300030
       vertices: []
       indices: 
       edges: []
@@ -481,6 +561,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 7e1aeeac0eb6f8147bb93169b55a6a7c
+      internalID: 21300032
       vertices: []
       indices: 
       edges: []
@@ -501,6 +582,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 56ffc51fe00fdcd4d9124a2eb3d368e2
+      internalID: 21300034
       vertices: []
       indices: 
       edges: []
@@ -521,6 +603,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: b50108ac2ff7f0145a3efad8532d8643
+      internalID: 21300036
       vertices: []
       indices: 
       edges: []
@@ -541,6 +624,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 2be6f91344315094191afb7628c54f91
+      internalID: 21300038
       vertices: []
       indices: 
       edges: []
@@ -561,6 +645,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 87a50a7efe5533849b27596b2b99b164
+      internalID: 21300040
       vertices: []
       indices: 
       edges: []
@@ -581,6 +666,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: cac46efb766a8aa4da2195f08b86d31a
+      internalID: 21300044
       vertices: []
       indices: 
       edges: []
@@ -601,6 +687,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: e0b94d550249edb4b925e0b5d0206472
+      internalID: 21300046
       vertices: []
       indices: 
       edges: []
@@ -621,6 +708,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 67bbee76fc73614478d1328678b8e1dc
+      internalID: 21300048
       vertices: []
       indices: 
       edges: []
@@ -641,6 +729,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 02e636afbdf5a8f40921dbb969eb6ead
+      internalID: 21300052
       vertices: []
       indices: 
       edges: []
@@ -661,6 +750,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 737633b459d679c4f94364c051b862e7
+      internalID: 21300054
       vertices: []
       indices: 
       edges: []
@@ -669,10 +759,12 @@ TextureImporter:
     physicsShape: []
     bones: []
     spriteID: e60f2183e6d0cc146abd62ec0371cbc8
+    internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
+    secondaryTextures: []
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0
